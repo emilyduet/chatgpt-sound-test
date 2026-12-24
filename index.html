@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<!-- EmilyDuet:start -->
+<!--
+  ChatGPT 音效實測
+  製作：EmilyDuet（YouTube）https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ
+  原版：https://emilyduet.github.io/chatgpt-sound-test/
+  專案：https://github.com/emilyduet/chatgpt-sound-test
+  授權：CC BY-NC 4.0。可以分享和修改，請保留這段、標示 EmilyDuet 並附上原版連結；不可以商業使用。
+-->
+<link rel="canonical" href="https://emilyduet.github.io/chatgpt-sound-test/"><meta name="author" content="EmilyDuet"><meta name="copyright" content="EmilyDuet，CC BY-NC 4.0"><link rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "ChatGPT 音效實測", "url": "https://emilyduet.github.io/chatgpt-sound-test/", "author": {"@type": "Organization", "name": "EmilyDuet", "url": "https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ"}, "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isBasedOn": "https://github.com/emilyduet/chatgpt-sound-test"}</script>
+<!-- EmilyDuet:end -->
+
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChatGPT 音效實測｜點一下就能聽｜EmilyDuet</title>
+<meta name="description" content="ChatGPT 音效生成實測：開門、打雷、台灣夜市、旅遊配樂、中文語音、遊戲音效。點一下就能聽，提示詞一鍵複製。">
+<!-- EmilyDuet 製作｜CC BY-NC 4.0｜https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ -->
+<style>
+:root{--bg:#faf7f0;--ink:#222228;--dim:#6b675f;--line:#e4dece;--card:#fff;--go:#0d8c6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main{max-width:1040px;margin:auto;padding:36px 20px 72px}h1{font-size:clamp(30px,5vw,46px);line-height:1.2;margin:0 0 10px}h2{font-size:25px;margin:44px 0 14px}p{margin:0 0 12px}.dim{color:var(--dim)}
+a{color:var(--go)}button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:9px 16px;background:#ece6d8;color:var(--ink)}button:hover{filter:brightness(.96)}button:focus-visible,a:focus-visible{outline:3px solid #f2b632;outline-offset:2px}
+.scene{background:#0b1120;border-radius:16px;overflow:hidden}.scene video{display:block;width:100%;aspect-ratio:16/9}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.tabs [aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;align-items:center;gap:12px}.play{flex:none;width:54px;height:54px;border-radius:50%;padding:0;background:var(--go);color:#fff;display:grid;place-items:center}.play svg{width:24px;height:24px;fill:currentColor}.c b{font-size:19px;line-height:1.3;display:block}.c small{color:var(--dim)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--go)}.say{background:var(--bg);border-radius:10px;padding:10px 12px;font-size:16px;white-space:pre-line;flex:1}.act{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.act button{padding:6px 12px;font-size:15px}
+table{border-collapse:collapse;width:100%;background:var(--card);border-radius:12px;overflow:hidden}table{min-width:600px}td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}.wrap{overflow-x:auto}footer{margin-top:52px;color:var(--dim);font-size:15px}
+</style></head><body><main>
+<h1>ChatGPT 做的聲音，點一下就能聽</h1>
+<p>OpenAI 在 2026 年 12 月 23 日公布這個功能。我用中文出了 8 題，成功的聲音都放在這裡，提示詞可以直接複製。</p>
+<h2>先看這個：一句話，幫動畫配上聲音</h2>
+<div class="scene"><video id="v" controls playsinline preload="metadata" src="scene/1_silent.mp4"></video></div>
+<div class="tabs" id="tabs"></div><p id="vs" class="dim"></p>
+<div id="groups"></div>
+<h2>實測紀錄</h2><div class="wrap"><table id="tb"><tr><th>題目</th><th>花的時間</th><th>結果</th></tr></table></div>
+<p class="dim" style="margin-top:12px">時間是從送出到檔案存好，各測一次，會受網路和人潮影響。網頁上的聲音有把音量調近，原始音量大小差很多。</p>
+<h2>使用前要知道</h2>
+<p>要付費方案，在網頁版或桌面版選「Work」，並開較高的推理強度。官方寫明不能唱歌、不能模仿歌手、不能複製真人聲音，也不能上傳音檔來修。</p>
+<p>官方說明：<a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">Generating sound in ChatGPT and Codex</a></p>
+<footer>EmilyDuet 製作｜<a href="https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ">YouTube 頻道</a>｜<a href="https://github.com/emilyduet/chatgpt-sound-test">GitHub</a>｜授權 CC BY-NC 4.0，歡迎非商業使用並註明出處</footer>
+</main><script src="data.js"></script><script>
+const P='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',S='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',$=s=>document.querySelector(s),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let now=null;const stop=()=>{if(now){now.a.pause();now.a.currentTime=0;now.b.innerHTML=P;now.b.setAttribute('aria-label','播放 '+now.n);now.i.style.width=0;now=null}};
+async function copy(t,b){try{await navigator.clipboard.writeText(t)}catch{const x=el('textarea');x.value=t;document.body.append(x);x.select();document.execCommand('copy');x.remove()}const o=b.textContent;b.textContent='複製好了';setTimeout(()=>b.textContent=o,1400)}
+DATA.groups.forEach(g=>{$('#groups').append(el('h2','',g.title));if(g.note)$('#groups').append(el('p','dim',g.note));const G=el('div','grid');g.items.forEach(x=>{const c=el('div','c'),t=el('div','top'),b=el('button','play'),w=el('div'),bar=el('div','bar'),i=el('i'),a=new Audio();a.preload='none';a.src='sounds/'+x.f+'.mp3';b.innerHTML=P;b.setAttribute('aria-label','播放 '+x.n);w.append(el('b','',x.n),el('small','',x.m));t.append(b,w);bar.append(i);c.append(t,bar);if(x.say)c.append(el('div','say',x.say));
+ const act=el('div','act');if(x.say){const k=el('button','','複製提示詞');k.onclick=()=>copy(x.say,k);act.append(k)}const d=el('a','','下載 MP3');d.href=a.src;d.download=x.n+'.mp3';act.append(d);c.append(act);G.append(c);
+ b.onclick=()=>{const same=now&&now.a===a;stop();$('#v').pause();if(!same){now={a,b,i,n:x.n};b.innerHTML=S;b.setAttribute('aria-label','停止 '+x.n);a.play().catch(stop)}};a.ontimeupdate=()=>{if(now&&now.a===a)i.style.width=100*a.currentTime/a.duration+'%'};a.onended=stop});$('#groups').append(G)});
+DATA.scene.forEach((s,k)=>{const b=el('button','',s.n);b.setAttribute('aria-pressed',!k);b.onclick=()=>{stop();[...$('#tabs').children].forEach(q=>q.setAttribute('aria-pressed',q===b));const v=$('#v');v.src='scene/'+s.f+'.mp4';$('#vs').textContent=s.say;v.play().catch(()=>{})};$('#tabs').append(b)});$('#vs').textContent=DATA.scene[0].say;$('#v').onplay=stop;
+DATA.rows.forEach(r=>{const t=el('tr');r.forEach(x=>t.append(el('td','',x)));$('#tb').append(t)});
+</script><!-- EmilyDuet:start -->
+<a id="ed-credit" href="https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ" target="_blank" rel="noopener" style="position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:2147483647;writing-mode:vertical-rl;padding:10px 4px;border-radius:0 7px 7px 0;background:rgba(12,15,26,.55);color:#fff;font:600 12px/1.2 system-ui,'Microsoft JhengHei',sans-serif;letter-spacing:.06em;text-decoration:none">EmilyDuet</a>
+<script>(()=>{const a=document.getElementById('ed-credit'),h=location.hostname;for(const k of['pointerdown','mousedown','touchstart','click'])a.addEventListener(k,e=>e.stopPropagation());
+if(h&&h!=='emilyduet.github.io'&&!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(h)){a.textContent='原作 EmilyDuet，看原版';a.href='https://emilyduet.github.io/chatgpt-sound-test/'}
+console.log('%cEmilyDuet','font:700 22px sans-serif;color:#ff8a5c','\n原版：https://emilyduet.github.io/chatgpt-sound-test/\n頻道：https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ\n授權：CC BY-NC 4.0，分享請標示出處')})()</script>
+<!-- EmilyDuet:end -->
+</body></html>
