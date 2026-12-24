@@ -1,5 +1,7 @@
 # ChatGPT 音效生成實測：8 題中文提示詞＋可以直接聽的聲音
 
+影片：[完整 8 題長片（6 分鐘）](https://youtu.be/dpq4LEhTYUc)｜[40 秒 Short](https://youtube.com/shorts/PStTxvpc9Uc)
+
 **[打開試聽網頁](https://emilyduet.github.io/chatgpt-sound-test/)**：點一下就能聽，提示詞可以複製。
 
 OpenAI 在 2026 年 12 月 23 日公布 ChatGPT 和 Codex 可以生成聲音。我用中文出了 8 題，把提示詞、成品和踩到的坑都放在這裡。
